@@ -1,4 +1,23 @@
 {
+  "name": "@iflow-mcp/defold-mcp",
+  "version": "1.2.7",
+  "description": "Complete MCP server for Defold game engine with Dotenv and Apple Silicon support",
+  "main": "index.js",
+  "bin": {
+    "defold-mcp": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "defold",
+    "game-engine",
+    "model-context-protocol"
+  ],
+  "author": "ChadAragorn",
+  "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.10.2",
     "chalk": "^4.1.2",
